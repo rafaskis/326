@@ -1026,7 +1026,7 @@ window.onload = function() {
                 const isGrafeiakoHoliday = (typeof GRAFEIAKO_ONLY_HOLIDAYS !== 'undefined' && GRAFEIAKO_ONLY_HOLIDAYS.includes(dateStr));
 
                 if (multiplier === 'ΒΑΡΔΙΑ') {
-                    hoursToPay += stepHours * (((day === 0) || isStandardHoliday) ? 1.8 : 1.5);
+                    hoursToPay += stepHours * (((day === 0) || isStandardHoliday) ? 2.0 : 1.5);
                 } else if (multiplier === 'ΓΡΑΦΕΙΑΚΟ') {
                     if ((day === 0) || isStandardHoliday || isGrafeiakoHoliday) {
                         hoursToPay += stepHours * 2.0;
