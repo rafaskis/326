@@ -2,7 +2,7 @@
 
 // Allowed navigation year limits
 const MIN_ALLOWED_YEAR = 2026;
-const MAX_ALLOWED_YEAR = 2026;
+const MAX_ALLOWED_YEAR = 2027;
 
 // Fixed annual holidays defined once (MM-DD)
 const FIXED_HOLIDAYS_MD = [
